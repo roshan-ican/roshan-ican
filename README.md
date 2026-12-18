@@ -2,6 +2,8 @@
 
 I'm a full-stack engineer in Abu Dhabi. I mostly work on backend and real-time systems, and I like owning a thing from the database all the way to production.
 
+Top 3.3% in Google's Agentic AI Hackathon 2025.
+
 Right now I'm at AMI Industries, building software for a shooting range: live scoring, camera control and a smart locker.
 
 Before this I spent a few years in fintech. I've worked on systems that settle $50M+ a month across 20+ banking partners, cut a 30M-record export job from 8 hours to under 1, and halved an AWS bill while keeping 99.9% uptime. More recently I got live video latency down from 410ms to under 150ms.
@@ -24,5 +26,3 @@ TypeScript, Node.js, Go, Kotlin, React, React Native, Flutter. PostgreSQL, Mongo
 ## Contact
 
 [Website](https://roshansahani.dev) · [LinkedIn](https://www.linkedin.com/in/roshan-ican/) · [Email](mailto:roshansahani535@gmail.com) · [Book a 15 min call](https://cal.com/roshan-ican-ysw53g/15min)
-
-Top 3.3% in Google's Agentic AI Hackathon 2025.
