@@ -4,6 +4,8 @@ I'm a full-stack engineer in Abu Dhabi. I mostly work on backend and real-time s
 
 Top 3.3% in Google's Agentic AI Hackathon 2025.
 
+AWS Certified Solutions Architect – Associate (SAA-C03) — [verify on Credly](https://www.credly.com/badges/bc162f20-00b2-461e-bef6-9ed03d3ec54c/linked_in_profile)
+
 Right now I'm at AMI Industries, building software for a shooting range: live scoring, camera control and a smart locker.
 
 Before this I spent a few years in fintech. I've worked on systems that settle $50M+ a month across 20+ banking partners, cut a 30M-record export job from 8 hours to under 1, and halved an AWS bill while keeping 99.9% uptime. More recently I got live video latency down from 410ms to under 150ms.
