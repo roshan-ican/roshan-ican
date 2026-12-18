@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="robot-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="robot-header-light.svg">
+  <img alt="Roshan's chalk robot jogs in, waves, and says thanks for viewing" src="robot-header-dark.svg" width="880">
+</picture>
+
 # Roshan Sahani
 
 I'm a full-stack engineer in Abu Dhabi. I mostly work on backend and real-time systems, and I like owning a thing from the database all the way to production.
